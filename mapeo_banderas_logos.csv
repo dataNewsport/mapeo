@@ -17,7 +17,7 @@ NARANJA,naranja.png,Activo
 NARANJA X,naranja.png,Activo
 SANTANDER,santander.png,Activo
 VISA,visa.svg,Activo
-VISA DEBITO,visa.svg,Activo
+VISA DEBITO,visadebito.png,Activo
 GALICIA,galicia.png,Activo
 MACRO,macro.png,Activo
 PROVINCIA,provincia.png,Activo
@@ -33,3 +33,8 @@ BRUBANK,brubank.png,Activo
 UALA,uala.png,Activo
 PERSONAL PAY,personalpay.png,Activo
 LEMON,lemon.png,Activo
+MODO PAYMENT,modo.png,Activo
+VISA ELECTRON,visadebito.png,Activo
+VALE,giftcard.png,Activo
+GIFT CARD,giftcard.png,Activo
+CAMBIO,cambio.png,Activo
