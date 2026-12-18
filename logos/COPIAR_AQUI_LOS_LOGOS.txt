@@ -1,2 +1,0 @@
-Copiá acá tus archivos .png y .svg desde:
-c:\Users\ZKN\Documents\GitHub\newsport-conciliacion\web\public\logos
