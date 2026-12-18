@@ -1,0 +1,20 @@
+bandera,nombre_archivo,estado
+AMEX,amex.png,Activo
+AMERICAN EXPRESS,amex.png,Activo
+BANCOR,bancor.png,Activo
+BBVA,bbva.png,Activo
+BNA,bna.png,Activo
+CABAL,cabal.png,Activo
+CREDICOOP,credicoop.svg,Activo
+GOCUOTAS,gocuotas.png,Activo
+ICBC,icbc.png,Activo
+MASTERCARD,mastercard.png,Inactivo
+MASTERCARD DEBITO,mastercard.png,Inactivo
+MERCADOLIBRE,mercadolibre.png,Activo
+MERCADOPAGO,mercadopago.png,Activo
+MODO,modo.png,Activo
+NARANJA,naranja.png,Activo
+NARANJA X,naranja.png,Activo
+SANTANDER,santander.png,Activo
+VISA,visa.svg,Activo
+VISA DEBITO,visa.svg,Activo
